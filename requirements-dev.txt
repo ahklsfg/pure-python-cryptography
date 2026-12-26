@@ -1,0 +1,4 @@
+pytest
+pycryptodome
+cryptography
+matplotlib

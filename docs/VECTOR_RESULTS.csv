@@ -1,0 +1,38 @@
+Module,Vector,Source,Result
+aes,aes128-ecb-gfsbox-0,NIST CAVS 11.1 AESVS ECB GFSbox AES-128 [ENCRYPT] COUNT 0,passed
+aes,fips197-app-b,"FIPS 197 (2001), Appendix B",passed
+aes,fips197-app-c1,"FIPS 197 (2001), Appendix C.1",passed
+aes,sp800-38a-f1-1,"NIST SP 800-38A, F.1.1, first block",passed
+aes_internal,key-schedule,"FIPS 197 (2001), Appendix A.1",passed
+aes_internal,sbox,"FIPS 197 (2001), Figure 7",passed
+aes_internal,initial-add-round-key,"FIPS 197 (2001), Appendix B, initial AddRoundKey",passed
+gf256,multiply-57-83,"FIPS 197 (2001), Section 4.2",passed
+gf256,multiply-57-13,"FIPS 197 (2001), Section 4.2",passed
+gf256,xtime-chain,"FIPS 197 (2001), Section 4.2",passed
+gf256,inverse-53,"GitHub issue #11, AES finite-field inverse example",passed
+mac,rfc4231-case-1,"RFC 4231 Section 4.2, Test Case 1",passed
+mac,rfc4231-case-2,"RFC 4231 Section 4.3, Test Case 2",passed
+mac,rfc4231-case-3,"RFC 4231 Section 4.4, Test Case 3",passed
+mac,rfc4231-case-4,"RFC 4231 Section 4.5, Test Case 4",passed
+mac,rfc4231-case-6,"RFC 4231 Section 4.7, Test Case 6",passed
+mac,rfc4231-case-7,"RFC 4231 Section 4.8, Test Case 7",passed
+modes,aes128-cbc-gfsbox-0,NIST CAVS 11.1 AESVS CBC GFSbox AES-128 [ENCRYPT] COUNT 0,passed
+modes,sp800-38a-cbc,NIST SP 800-38A Section F.2.1,passed
+modes,sp800-38a-ctr,NIST SP 800-38A Section F.5.1,passed
+numtheory,egcd,"GitHub issue #5, extended Euclid acceptance example",passed
+numtheory,modinv,"GitHub issue #5, modular inverse acceptance example",passed
+numtheory,modexp,"GitHub issue #6, modular exponentiation acceptance example",passed
+numtheory,crt,"GitHub issue #9, classic CRT acceptance example",passed
+rsa,wycheproof-tc1,"C2SP Wycheproof rsa_signature_2048_sha256_test.json, tcId 1",passed
+rsa,wycheproof-tc2,"C2SP Wycheproof rsa_signature_2048_sha256_test.json, tcId 2",passed
+rsa,wycheproof-tc9,"C2SP Wycheproof rsa_signature_2048_sha256_test.json, tcId 9",passed
+rsa,wycheproof-tc10,"C2SP Wycheproof rsa_signature_2048_sha256_test.json, tcId 10",passed
+rsa,wycheproof-tc11,"C2SP Wycheproof rsa_signature_2048_sha256_test.json, tcId 11",passed
+rsa,wycheproof-tc12,"C2SP Wycheproof rsa_signature_2048_sha256_test.json, tcId 12",passed
+rsa,wycheproof-tc13,"C2SP Wycheproof rsa_signature_2048_sha256_test.json, tcId 13",passed
+rsa,wycheproof-tc14,"C2SP Wycheproof rsa_signature_2048_sha256_test.json, tcId 14",passed
+sha256,sha256-shortmsg-8,NIST CAVS 11.0 SHA256ShortMsg Len = 8,passed
+sha256,empty,NIST CSRC SHA-256 examples / RFC 6234 Section 8.4,passed
+sha256,abc,NIST CSRC SHA-256 examples / RFC 6234 Section 8.4,passed
+sha256,448-bit,NIST CSRC SHA-256 examples / RFC 6234 Section 8.4,passed
+sha256,million-a,NIST CSRC SHA-256 examples / RFC 6234 Section 8.4,passed

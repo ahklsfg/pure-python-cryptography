@@ -1,0 +1,46 @@
+[
+  {
+    "name": "aes128-ecb-gfsbox-0",
+    "source": "NIST CAVS 11.1 AESVS ECB GFSbox AES-128 [ENCRYPT] COUNT 0",
+    "inputs": {
+      "block16": "f34481ec3cc627bacd5dc3fb08f273e6",
+      "key16": "00000000000000000000000000000000"
+    },
+    "expected": {
+      "ciphertext": "0336763e966d92595a567cc9ce537f5e"
+    }
+  },
+  {
+    "name": "fips197-app-b",
+    "source": "FIPS 197 (2001), Appendix B",
+    "inputs": {
+      "block16": "3243f6a8885a308d313198a2e0370734",
+      "key16": "2b7e151628aed2a6abf7158809cf4f3c"
+    },
+    "expected": {
+      "ciphertext": "3925841d02dc09fbdc118597196a0b32"
+    }
+  },
+  {
+    "name": "fips197-app-c1",
+    "source": "FIPS 197 (2001), Appendix C.1",
+    "inputs": {
+      "block16": "00112233445566778899aabbccddeeff",
+      "key16": "000102030405060708090a0b0c0d0e0f"
+    },
+    "expected": {
+      "ciphertext": "69c4e0d86a7b0430d8cdb78070b4c55a"
+    }
+  },
+  {
+    "name": "sp800-38a-f1-1",
+    "source": "NIST SP 800-38A, F.1.1, first block",
+    "inputs": {
+      "block16": "6bc1bee22e409f96e93d7e117393172a",
+      "key16": "2b7e151628aed2a6abf7158809cf4f3c"
+    },
+    "expected": {
+      "ciphertext": "3ad77bb40d7a3660a89ecaf32466ef97"
+    }
+  }
+]

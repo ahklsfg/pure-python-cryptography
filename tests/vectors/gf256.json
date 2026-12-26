@@ -1,0 +1,44 @@
+[
+  {
+    "name": "multiply-57-83",
+    "source": "FIPS 197 (2001), Section 4.2",
+    "inputs": {
+      "a": "57",
+      "b": "83"
+    },
+    "expected": {
+      "product": "c1"
+    }
+  },
+  {
+    "name": "multiply-57-13",
+    "source": "FIPS 197 (2001), Section 4.2",
+    "inputs": {
+      "a": "57",
+      "b": "13"
+    },
+    "expected": {
+      "product": "fe"
+    }
+  },
+  {
+    "name": "xtime-chain",
+    "source": "FIPS 197 (2001), Section 4.2",
+    "inputs": {
+      "a": "57"
+    },
+    "expected": {
+      "chain": "ae478e07"
+    }
+  },
+  {
+    "name": "inverse-53",
+    "source": "GitHub issue #11, AES finite-field inverse example",
+    "inputs": {
+      "a": "53"
+    },
+    "expected": {
+      "inverse": "ca"
+    }
+  }
+]

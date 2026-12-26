@@ -1,0 +1,13 @@
+group,operation,payload_bytes,samples,own_seconds,reference_seconds,reference,own_mib_s,reference_mib_s,prime_mean_seconds
+symmetric,AES block,16,5,0.000126034,2.06E-06,PyCryptodome (reuses key schedule),0.121069273,7.411568529,
+symmetric,AES-CBC,32768,5,0.345973011,5.23E-05,PyCryptodome,0.090324965,597.4115378,
+symmetric,AES-CTR,32768,5,0.162250023,2.28E-05,PyCryptodome,0.192603979,1368.872922,
+symmetric,SHA-256,32768,5,0.167961183,2.62E-05,hashlib,0.186054893,1190.521532,
+symmetric,HMAC-SHA256,32768,5,0.089915005,2.59E-05,hmac,0.347550445,1205.214239,
+asymmetric,Modexp 2048-bit,0,5,0.042415145,0.030279374,built-in pow,,,
+asymmetric,RSA decrypt,0,5,0.012986905,0.045694281,our modexp without CRT,,,
+asymmetric,RSA sign,0,5,0.013189589,0.0011788,PyCryptodome,,,
+asymmetric,RSA verify,0,5,0.000396515,7.24E-05,PyCryptodome,,,
+asymmetric,RSA keygen,0,5,1.604163778,0.239495626,PyCryptodome,,,
+prime,512-bit prime,0,5,0.091200986,,,,,0.118801654
+prime,1024-bit prime,0,5,0.574873952,,,,,1.019168267

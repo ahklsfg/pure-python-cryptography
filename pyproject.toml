@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cse242crypto"
+version = "0.1.0"
+description = "Pure-Python cryptography coursework for CSE242"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["cse242crypto"]
+
+[project.scripts]
+cse242crypto = "cse242crypto.cli:main"
+
+[project.gui-scripts]
+cse242crypto-gui = "cse242crypto.gui:main"

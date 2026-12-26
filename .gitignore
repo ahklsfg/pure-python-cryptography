@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+keys/
+*.enc
+*.sig
+*.hmac
+.pytest_cache/
+*.egg-info/
+build/
+*.spec
+*.dec
+/docs/results.xml

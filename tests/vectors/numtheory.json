@@ -1,0 +1,51 @@
+[
+  {
+    "name": "egcd",
+    "source": "GitHub issue #5, extended Euclid acceptance example",
+    "inputs": {
+      "a": "f0",
+      "b": "2e"
+    },
+    "expected": {
+      "gcd": "02"
+    }
+  },
+  {
+    "name": "modinv",
+    "source": "GitHub issue #5, modular inverse acceptance example",
+    "inputs": {
+      "a": "03",
+      "m": "0b"
+    },
+    "expected": {
+      "inverse": "04"
+    }
+  },
+  {
+    "name": "modexp",
+    "source": "GitHub issue #6, modular exponentiation acceptance example",
+    "inputs": {
+      "base": "04",
+      "exp": "0d",
+      "mod": "01f1"
+    },
+    "expected": {
+      "residue": "01bd"
+    }
+  },
+  {
+    "name": "crt",
+    "source": "GitHub issue #9, classic CRT acceptance example",
+    "inputs": {
+      "residue_1": "02",
+      "residue_2": "03",
+      "residue_3": "02",
+      "modulus_1": "03",
+      "modulus_2": "05",
+      "modulus_3": "07"
+    },
+    "expected": {
+      "solution": "17"
+    }
+  }
+]

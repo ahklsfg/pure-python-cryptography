@@ -1,0 +1,53 @@
+[
+  {
+    "name": "sha256-shortmsg-8",
+    "source": "NIST CAVS 11.0 SHA256ShortMsg Len = 8",
+    "inputs": {
+      "data": "d3"
+    },
+    "expected": {
+      "digest": "28969cdfa74a12c82f3bad960b0b000aca2ac329deea5c2328ebc6f2ba9802c1"
+    }
+  },
+  {
+    "name": "empty",
+    "source": "NIST CSRC SHA-256 examples / RFC 6234 Section 8.4",
+    "inputs": {
+      "data": ""
+    },
+    "expected": {
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "name": "abc",
+    "source": "NIST CSRC SHA-256 examples / RFC 6234 Section 8.4",
+    "inputs": {
+      "data": "616263"
+    },
+    "expected": {
+      "digest": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    }
+  },
+  {
+    "name": "448-bit",
+    "source": "NIST CSRC SHA-256 examples / RFC 6234 Section 8.4",
+    "inputs": {
+      "data": "6162636462636465636465666465666765666768666768696768696a68696a6b696a6b6c6a6b6c6d6b6c6d6e6c6d6e6f6d6e6f706e6f7071"
+    },
+    "expected": {
+      "digest": "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1"
+    }
+  },
+  {
+    "name": "million-a",
+    "source": "NIST CSRC SHA-256 examples / RFC 6234 Section 8.4",
+    "inputs": {
+      "data": "61",
+      "repeat": "0f4240"
+    },
+    "expected": {
+      "digest": "cdc76e5c9914fb9281a1c7e284d73e67f1809a48a497200e046d39ccc7112cd0"
+    }
+  }
+]
